@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_chat"
+        android:icon="@android:drawable/ic_dialog_email"
+        android:title="وكيل هرمز" />
+    <item
+        android:id="@+id/nav_local_models"
+        android:icon="@android:drawable/stat_sys_download_done"
+        android:title="النماذج المحلية" />
+    <item
+        android:id="@+id/nav_tools"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="قائمة الإضافات" />
+</menu>

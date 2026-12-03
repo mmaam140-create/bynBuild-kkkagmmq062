@@ -1,0 +1,12 @@
+services:
+  apk-builder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: smartagent-apk-builder
+    volumes:
+      - ./dist:/out
+      - gradle-cache:/root/.gradle
+
+volumes:
+  gradle-cache:
